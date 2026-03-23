@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* ЭТА СТРОЧКА ЗАСТАВИТ ТЕМУ ПЕРЕКЛЮЧАТЬСЯ ПО КНОПКЕ, А НЕ ПО СИСТЕМЕ */
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f6f8fc;
+  --foreground: #0f172a;
+
+  /* Тень для карточек (Light) */
+  --shadow-card-hover:
+    0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.03);
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f6f8fc;
+
+  /* Тень для карточек (Dark) */
+  --shadow-card-hover:
+    0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+@theme {
+  --font-sans: var(--font-rubik), ui-sans-serif, system-ui, sans-serif;
+
+  /* Кастомные тени, привязанные к переменным */
+  --shadow-card-hover: var(--shadow-card-hover);
+
+  /* Утилиты закругления */
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+}
+
+/* Базовые стили */
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-gray-200);
+  }
+
+  .dark *,
+  .dark ::after,
+  .dark ::before {
+    border-color: var(--color-slate-700);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+}
+
+/* Утилита для glassmorphism */
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-[#1E293B]/70 backdrop-blur-md border border-white/20 dark:border-white/10;
+  }
+}

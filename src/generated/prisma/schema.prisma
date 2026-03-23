@@ -1,0 +1,82 @@
+generator client {
+  provider   = "prisma-client-js"
+  output     = "../src/generated/prisma"
+  engineType = "library"
+  // previewFeatures = ["driverAdapters"] <-- УДАЛИТЬ ИЛИ ЗАКОММЕНТИРОВАТЬ ЭТУ СТРОКУ
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id       Int     @id @default(autoincrement())
+  email    String  @unique
+  username String  @unique
+  password String // В идеале тут будет хэш (например, bcrypt)
+  avatar   String?
+  bio      String? // Описание профиля "О себе"
+
+  // Связи
+  products Product[] // Товары, которые юзер продает
+  chats    Chat[] // Чаты, в которых состоит юзер
+  messages Message[] // Сообщения, написанные юзером
+
+  createdAt DateTime @default(now())
+
+  @@map("users")
+}
+
+model Product {
+  id              Int    @id @default(autoincrement())
+  img             String // Ссылка на загруженную картинку
+  title           String
+  description     String
+  basePrice       Float
+  discountPercent Int    @default(0)
+  rating          Float  @default(0)
+
+  // Категории и игры
+  game       String // Например: "CS2", "Dota 2", "Genshin Impact"
+  categories String[] // Например: ["Скины", "Аккаунты", "Ключи"]
+
+  // Статус
+  isSold Boolean @default(false) // Если true - товар куплен, скрываем из каталога
+
+  // Продавец
+  sellerId Int
+  seller   User @relation(fields: [sellerId], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("products")
+}
+
+// === НОВЫЕ ТАБЛИЦЫ ДЛЯ ЧАТОВ ===
+
+model Chat {
+  id       Int       @id @default(autoincrement())
+  users    User[] // В чате обычно 2 участника (продавец и покупатель)
+  messages Message[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("chats")
+}
+
+model Message {
+  id   Int    @id @default(autoincrement())
+  text String
+
+  chatId Int
+  chat   Chat @relation(fields: [chatId], references: [id], onDelete: Cascade)
+
+  senderId Int
+  sender   User @relation(fields: [senderId], references: [id])
+
+  createdAt DateTime @default(now())
+
+  @@map("messages")
+}

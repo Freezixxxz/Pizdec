@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Жирный аккаунт WoT Blitz (65% побед, 15 топов)",
+      "basePrice": 1250,
+      "discountPercent": 15,
+      "img": "/images/products/img-1.jpg",
+      "categories": ["WoTBlitz", "Accounts"],
+      "description": "Идеальный твинк для нагиба! На аккаунте 15 исследованных десяток, включая имбовые T-22 ср. и Super Conqueror. В ангаре 25 000 голды и куча бустеров. Почта родная, отвяжу при вас в дискорде.",
+      "rating": 5.0
+    },
+    {
+      "id": 2,
+      "title": "Услуга: Буст рейтинга Dota 2 (до 5000 MMR)",
+      "basePrice": 450,
+      "discountPercent": 0,
+      "img": "https://placehold.co/800x600/0F172A/EC4899?text=Dota+2+Boost",
+      "categories": ["Services"],
+      "description": "Застряли на рекрутах? Наш бустер (Титан, 8k MMR) вытащит ваш аккаунт со дна скрытого пула. Играем без читов и переливания, можно с трансляцией в Discord. Полная анонимность.",
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "title": "Genshin Impact — Аккаунт с С6 Ху Тао + Хома",
+      "basePrice": 2800,
+      "discountPercent": 20,
+      "img": "https://placehold.co/800x600/0F172A/10B981?text=Genshin+Impact",
+      "categories": ["Accounts"],
+      "description": "Мечта любого симпа! Аккаунт 60 ранга. Ху Тао С6 с сигнатурным копьем, Е Лань, Райдэн, Чжун Ли. Бездна закрывается левой пяткой. Отдаю с почтой и чеками.",
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "title": "5 000 В-Баксов (Fortnite) на ваш аккаунт",
+      "basePrice": 185,
+      "discountPercent": 10,
+      "img": "https://placehold.co/800x600/0F172A/3B82F6?text=V-Bucks",
+      "categories": ["currency"],
+      "description": "Официальное пополнение В-Баксов на ваш аккаунт Epic Games через Xbox. Работает на всех платформах (PC, PS, Mobile). Зачисление в течение 10 минут после оплаты.",
+      "rating": 5.0
+    },
+    {
+      "id": 5,
+      "title": "Калибровка CS2 / Premier (10 побед)",
+      "basePrice": 200,
+      "discountPercent": 0,
+      "img": "https://placehold.co/800x600/0F172A/F59E0B?text=CS2+Boost",
+      "categories": ["Services"],
+      "description": "Отыграем 10 калибровочных матчей в CS2 с максимальным винрейтом. Гарантируем получение от 15 000 до 20 000 Elo (в зависимости от ваших прошлых результатов).",
+      "rating": 4.7
+    },
+    {
+      "id": 6,
+      "title": "Ключ Steam: Cyberpunk 2077 + Phantom Liberty",
+      "basePrice": 320,
+      "discountPercent": 25,
+      "img": "https://placehold.co/800x600/0F172A/EAB308?text=Cyberpunk+2077",
+      "categories": ["Accounts"],
+      "description": "Глобальный Steam-ключ для активации полной версии игры вместе с масштабным DLC. Активируется в любом регионе, включая РФ и РБ. Моментальная доставка.",
+      "rating": 4.9
+    },
+    {
+      "id": 7,
+      "title": "10 000 Золота (WoT Blitz) — Срочно",
+      "basePrice": 120,
+      "discountPercent": 5,
+      "img": "https://placehold.co/800x600/0F172A/8B5CF6?text=Blitz+Gold",
+      "categories": ["WoTBlitz", "currency"],
+      "description": "Пополнение золота на ваш аккаунт Lesta/WG. Идеально для покупки премиум-танков или боевого пропуска. Передача подарком или зачислением на аккаунт.",
+      "rating": 5.0
+    },
+    {
+      "id": 8,
+      "title": "Аккаунт Valorant (Immortal 2, много скинов)",
+      "basePrice": 950,
+      "discountPercent": 0,
+      "img": "https://placehold.co/800x600/0F172A/EF4444?text=Valorant+ACC",
+      "categories": ["Accounts"],
+      "description": "Топовый аккаунт для мейна. Ранг Иммортал 2. В инвентаре: Vandal Prime, Phantom Oni, нож Керамбит Champion. Вложено более 30к рублей. Регион - Турция (дешевый донат).",
+      "rating": 4.6
+    },
+    {
+      "id": 9,
+      "title": "Фарм серебра WoT Blitz (10 млн кредитов)",
+      "basePrice": 80,
+      "discountPercent": 0,
+      "img": "https://placehold.co/800x600/0F172A/8B5CF6?text=Blitz+Farm",
+      "categories": ["WoTBlitz", "Services"],
+      "description": "Нафармим 10 000 000 серебра на ваших премиум-танках. Играем с винрейтом 60%+, стату не сольем. Срок выполнения: 1-2 дня. Требуется передача аккаунта.",
+      "rating": 4.8
+    },
+    {
+      "id": 10,
+      "title": "Discord Nitro (1 год + 2 буста сервера)",
+      "basePrice": 450,
+      "discountPercent": 30,
+      "img": "https://placehold.co/800x600/0F172A/6366F1?text=Discord+Nitro",
+      "categories": ["currency", "Services"],
+      "description": "Полноценный Дискорд Нитро на 12 месяцев. Анимированные аватарки, кастомные баннеры, эмодзи везде и стримы в 4K. Подключение через турецкую карту, безопасно.",
+      "rating": 5.0
+    },
+    {
+      "id": 11,
+      "title": "Robux (Roblox) — 2 000 R$",
+      "basePrice": 140,
+      "discountPercent": 0,
+      "img": "https://placehold.co/800x600/0F172A/22D3EE?text=Robux",
+      "categories": ["currency"],
+      "description": "Покупка Робуксов через Gamepass. Покрываем комиссию маркетплейса! Робуксы придут на ваш аккаунт в статусе Pending и зачислятся ровно через 5 дней.",
+      "rating": 4.5
+    },
+    {
+      "id": 12,
+      "title": "Личный Steam аккаунт (150+ игр, CS2 Prime)",
+      "basePrice": 1800,
+      "discountPercent": 15,
+      "img": "https://placehold.co/800x600/0F172A/A855F7?text=Steam+VIP",
+      "categories": ["Accounts"],
+      "description": "Личный аккаунт, которому 9 лет. Нет VAC банов. Есть CS2 Prime, RUST, GTA V, RDR 2, Elden Ring, Hogwarts Legacy и куча инди. Отдаю первую почту.",
+      "rating": 4.9
+    }
+  ]
+}
